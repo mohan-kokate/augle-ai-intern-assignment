@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/
+data_synth/
+runs/
+wandb/
+audit_index/
+*.pt
+.env
+.venv/
+.pytest_cache/

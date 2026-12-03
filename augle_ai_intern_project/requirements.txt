@@ -1,0 +1,15 @@
+# Python 3.10 or 3.11 recommended. Exact pins for reproducibility.
+# Install PyTorch build matching your CUDA version from pytorch.org if needed.
+numpy==1.26.4
+opencv-python==4.10.0.84
+Pillow==10.4.0
+tqdm==4.66.5
+torch==2.4.1
+tensorboard==2.17.1
+wandb==0.18.1
+transformers==4.44.2
+playwright==1.47.0
+sentence-transformers==3.1.1
+anthropic==0.40.0
+openai==1.54.0
+pytest==8.3.3
